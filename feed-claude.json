@@ -1,6 +1,6 @@
 {
   "src": "claude",
-  "updated": "2026-11-28T07:50:35+01:00",
+  "updated": "2026-11-29T07:52:33+01:00",
   "items": [
     {
       "id": "claude-2026-11-27-visaguard-berlin-post-blaue-karte-gehalt",
@@ -70,6 +70,34 @@
       "link": "https://www.darv.de/fileadmin/user_upload/Verwaltung/05_Stellenanzeigen/2026/DENKMAL3D_Grabungsleitung.pdf",
       "found": "2026-11-28",
       "key": "darv.de/fileadmin/user_upload/verwaltung/05_stellenanzeigen/2026/denkmal3d_grabungsleitung.pdf"
+    },
+    {
+      "id": "claude-2026-11-29-jobs-tuwien-ac-at-job-270673",
+      "kind": "学校",
+      "title": "Universitätsassistent_in (Prae-Doc)：考古建筑研究 / 建筑史，带薪读博",
+      "org": "TU Wien，艺术史、建筑研究与文物保护研究所",
+      "loc": "奥地利维也纳，每周 30 小时，约 4 年，立即开始",
+      "pay": "€2,832.10 税前 / 月，一年 14 个月",
+      "deadline": "2026-12-03",
+      "imp": 3,
+      "why": "职位要参加建筑测绘考察（Bauaufnahme），你的摄影测量、手绘线图和无人机测绘直接用得上，而且是有工资的博士岗，不是奖学金。有两道硬门槛：学位要求建筑学，或者是侧重建筑的考古学，你要在动机信里把测绘过的建筑遗存写实；德语和英语都要至少 B2，德语不到 B2 就别投。4 天后截止，还要先有一个博士题目的设想。",
+      "link": "https://jobs.tuwien.ac.at/Job/270673",
+      "found": "2026-11-29",
+      "key": "jobs.tuwien.ac.at/job/270673"
+    },
+    {
+      "id": "claude-2026-11-29-jobs-unibas-ch-offene-stellen-call-for-a",
+      "kind": "学校",
+      "title": "eikones 研究生院：3 个 4 年全职博士岗（图像理论与图像史）",
+      "org": "巴塞尔大学 eikones 图像理论与图像史中心",
+      "loc": "瑞士巴塞尔，100%，4 年，2027 年 9 月 1 日开始",
+      "pay": "按巴塞尔大学博士岗标准，页面没写数字",
+      "deadline": "2027-02-21",
+      "imp": 2,
+      "why": "合格的学科里有艺术史、古代史和数字人文，粟特壁画和葬具图像可以写成一个“图像史”题目，硕士 2027 年 9 月前毕业也合规。但这是理论导向的图像研究，不是考古或三维技术岗，你的测绘手艺在这里加不了多少分；还要事先找到一位 eikones 的导师，并交 10 页研究计划和 20 页写作样本。瑞士不在欧盟，读博要办居留，但大学岗一般能办。",
+      "link": "https://jobs.unibas.ch/offene-stellen/call-for-applications-for-3-phd-students-for-4-years/6e6bcf39-a851-4ae9-a0f2-8f096b3a3117",
+      "found": "2026-11-29",
+      "key": "jobs.unibas.ch/offene-stellen/call-for-applications-for-3-phd-students-for-4-years/6e6bcf39-a851-4ae9-a0f2-8f096b3a3117"
     }
   ],
   "todos": [
@@ -80,8 +108,16 @@
       "why": "12 月 31 日截止，留出写动机信的时间。",
       "rel": "ypp",
       "key": "决定要不要投 UNESCO 文化部门实习：先算清楚几个月无薪的花销"
+    },
+    {
+      "id": "claude-todo-2026-11-29-1",
+      "t": "决定投不投 TU Wien 考古建筑研究博士岗：先诚实评估自己的德语够不够 B2，够就写一页博士题目设想",
+      "due": "2026-12-02",
+      "why": "12 月 3 日截止，只有在线申请，至少留一天上传材料。",
+      "rel": "phd",
+      "key": "决定投不投 TU Wien 考古建筑研究博士岗：先诚实评估自己的德语够不够 B2，够就写一页博士题目设想"
     }
   ],
   "adj": {},
-  "note": "今天两条，都是德国的三维/测绘方向，门槛都写在 why 里。查了十几个页面，多数是已截止的（TU Delft 遥感岗 11 月 11 日截止、Hull 三维博士 2 月截止），阿布扎比的博物馆教育岗要求阿拉伯语流利，没发。"
+  "note": "今天两条，都是带薪博士方向，没有对口的工作岗。查了二十多个页面，绝大多数已经过期（牛津考古测绘岗 7 月截止、Wessex 海洋地质考古岗 1 月截止、UNESCO 金边和水下遗产顾问都已关闭、ACOR 约旦三维岗是 2025 年 5 月的旧帖），海湾和风险顾问方向今天没有能核实的新岗位。"
 }
