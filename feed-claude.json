@@ -1,6 +1,6 @@
 {
   "src": "claude",
-  "updated": "2026-12-07T07:51:30+01:00",
+  "updated": "2026-12-08T07:50:02+01:00",
   "items": [
     {
       "id": "claude-2026-11-27-visaguard-berlin-post-blaue-karte-gehalt",
@@ -98,6 +98,20 @@
       "link": "https://jobs.unibas.ch/offene-stellen/call-for-applications-for-3-phd-students-for-4-years/6e6bcf39-a851-4ae9-a0f2-8f096b3a3117",
       "found": "2026-11-29",
       "key": "jobs.unibas.ch/offene-stellen/call-for-applications-for-3-phd-students-for-4-years/6e6bcf39-a851-4ae9-a0f2-8f096b3a3117"
+    },
+    {
+      "id": "claude-2026-12-08-iccrom-org-opportunity-programme-officer",
+      "kind": "联合国",
+      "title": "Programme Officer（IP-2）：城市与建成遗产保护、气候行动和灾害风险管理",
+      "org": "ICCROM 国际文物保护与修复研究中心",
+      "loc": "意大利罗马总部，固定期限 1 年，试用期 6 个月",
+      "pay": "国际职员薪级 IP-2，免税，页面没写具体数字",
+      "deadline": "2026-12-30",
+      "imp": 2,
+      "why": "人在意大利，罗马总部不涉及跨国搬家，方向也贴着世界遗产和风险路线。但有两道硬门槛：英语和法语都要求书面和口语流利，你的法语还在学，这一条现在就卡住；另外要 4 年以上相关工作和项目协调经验，学科偏建筑、城市规划和防灾，你要把博物馆项目统筹那部分写成项目管理才算得上。法语不到流利就别投，留着当以后 ICCROM 岗位的门槛参照。",
+      "link": "https://www.iccrom.org/opportunity/programme-officer",
+      "found": "2026-12-08",
+      "key": "iccrom.org/opportunity/programme-officer"
     }
   ],
   "todos": [
@@ -119,5 +133,5 @@
     }
   ],
   "adj": {},
-  "note": "今天没有值得发的。查了德国州考古局和大学的招聘（波恩 LVR 两个半职岗、HU Berlin 的 ERC 项目、TU Dresden 三维测量岗）、海湾和澳洲的遗产岗、带薪博士和资助，要么已经截止，要么卡在博士学位、南亚方向或当地工作权上，要么半职 E9b 撑不起工签。"
+  "note": "今天只有 1 条，而且是边缘的。查了德国州考古局和大学招聘（LVR 的 AVE 半职岗、Xanten 暑期学院、Tübingen 半职、慕尼黑出土物去向项目）、海湾的数字文遗和博物馆教育岗、澳洲遗产咨询、海上风电考古、带薪博士和资助，要么已经截止，要么要求阿拉伯语、当地工作权或博士学位，要么原页打不开核实不了。"
 }
