@@ -1,6 +1,6 @@
 {
   "src": "claude",
-  "updated": "2026-12-08T07:50:02+01:00",
+  "updated": "2026-12-09T07:50:41+01:00",
   "items": [
     {
       "id": "claude-2026-11-27-visaguard-berlin-post-blaue-karte-gehalt",
@@ -112,6 +112,20 @@
       "link": "https://www.iccrom.org/opportunity/programme-officer",
       "found": "2026-12-08",
       "key": "iccrom.org/opportunity/programme-officer"
+    },
+    {
+      "id": "claude-2026-12-09-archaeopilot-de-de-angebot-projektleiter",
+      "kind": "工作",
+      "title": "Grabungstechniker Archäologie（全职、无固定期限）",
+      "org": "Buchholz + Partner GmbH",
+      "loc": "德国萨克森 Schkeuditz（工地流动，需跑外地）",
+      "pay": "未写明",
+      "deadline": "",
+      "imp": 2,
+      "why": "GNSS、全站仪、QGIS 和数字记录对得上你的加拿大商业考古经历，但硬门槛是德语 B2 加 B 照，而且这类发掘技术员工资多半够不到蓝卡 48.1k 线，走的会是普通专业人才居留而不是蓝卡。只适合当“德语到 B2 之后的落地岗”参考，页面没写发布日期和截止日。",
+      "link": "https://archaeopilot.de/de/angebot/projektleiter-archaeologie-m-w-d-in-vollzeit",
+      "found": "2026-12-09",
+      "key": "archaeopilot.de/de/angebot/projektleiter-archaeologie-m-w-d-in-vollzeit"
     }
   ],
   "todos": [
@@ -133,5 +147,5 @@
     }
   ],
   "adj": {},
-  "note": "今天只有 1 条，而且是边缘的。查了德国州考古局和大学招聘（LVR 的 AVE 半职岗、Xanten 暑期学院、Tübingen 半职、慕尼黑出土物去向项目）、海湾的数字文遗和博物馆教育岗、澳洲遗产咨询、海上风电考古、带薪博士和资助，要么已经截止，要么要求阿拉伯语、当地工作权或博士学位，要么原页打不开核实不了。"
+  "note": "今天只有 1 条，而且是边缘的。查了德国三维记录和摄影测量岗、博士岗、中国藏品来源研究、海湾博物馆教育、海上风电考古、联合国和资助，翻到的大多已经截止（Senckenberg 3D、Herder Opt3D、伯尔尼数字考古、阿姆斯特丹 VR 博士），要么要阿拉伯语或博士学位，要么原页打不开核实不了（不伦瑞克东亚策展、下萨克森来源研究）。"
 }
