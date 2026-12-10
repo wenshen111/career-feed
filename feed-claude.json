@@ -1,6 +1,6 @@
 {
   "src": "claude",
-  "updated": "2026-12-09T07:50:41+01:00",
+  "updated": "2026-12-10T07:50:25+01:00",
   "items": [
     {
       "id": "claude-2026-11-27-visaguard-berlin-post-blaue-karte-gehalt",
@@ -126,6 +126,34 @@
       "link": "https://archaeopilot.de/de/angebot/projektleiter-archaeologie-m-w-d-in-vollzeit",
       "found": "2026-12-09",
       "key": "archaeopilot.de/de/angebot/projektleiter-archaeologie-m-w-d-in-vollzeit"
+    },
+    {
+      "id": "claude-2026-12-10-careers-universiteitleiden-nl-job-leiden",
+      "kind": "学校",
+      "title": "PhD Candidate：东南阿拉伯早期青铜时代的环境间歇性（带薪博士，4 年）",
+      "org": "莱顿大学考古学院，世界考古系（NWO 资助）",
+      "loc": "荷兰莱顿，1.0 FTE，2027 年 3 月起（可晚些开始），含阿曼 Bat 遗址田野和巴黎索邦实验室驻留",
+      "pay": "€3,204–€4,051 税前 / 月，另有 8% 假期津贴和 8.3% 年终奖",
+      "deadline": "2026-12-17",
+      "imp": 3,
+      "why": "是雇员合同的带薪博士，又在阿曼做田野，和海湾路线挂得上；门槛只要考古硕士在入职前拿到、有调查和发掘经验、英语好，你的加拿大商业考古经历够用，不卡德语法语。但核心方法是腹足类贝壳的稳定同位素分析，不是三维或 GIS，你的测绘手艺只是加分；硕士要在入职日前毕业，3 月开始你多半赶不上，要在动机信里直接写能开始的月份。离截止只有 7 天。",
+      "link": "https://careers.universiteitleiden.nl/job/Leiden-PhD-Candidate-Reconstructing-Environmental-Intermittency-in-Early-Bronze-Age-southeast-Arabia-%281_0/17063-en_US/",
+      "found": "2026-12-10",
+      "key": "careers.universiteitleiden.nl/job/leiden-phd-candidate-reconstructing-environmental-intermittency-in-early-bronze-age-southeast-arabia-%281_0/17063-en_us"
+    },
+    {
+      "id": "claude-2026-12-10-world-archaeology-com-news-cwa-photo-com",
+      "kind": "比赛",
+      "title": "Current World Archaeology 2027 年摄影比赛",
+      "org": "Current World Archaeology 杂志",
+      "loc": "线上投稿，全球遗址或文物均可",
+      "pay": "获奖作品登杂志和 2027 年伦敦 CA Live! 会议展示；冠军另得 2 张会议票和奖杯",
+      "deadline": "2027-01-25",
+      "imp": 2,
+      "why": "最多投 5 张，业余和专业一起评，拒收 AI 生成或 AI 修图的作品。你手上有现成的田野和遗址照片，成本只是挑图写说明；奖品不值钱，价值只在作品集里多一行，别为它专门出门拍。",
+      "link": "https://www.world-archaeology.com/news/cwa-photo-competition/",
+      "found": "2026-12-10",
+      "key": "world-archaeology.com/news/cwa-photo-competition"
     }
   ],
   "todos": [
@@ -144,8 +172,16 @@
       "why": "12 月 3 日截止，只有在线申请，至少留一天上传材料。",
       "rel": "phd",
       "key": "决定投不投 TU Wien 考古建筑研究博士岗：先诚实评估自己的德语够不够 B2，够就写一页博士题目设想"
+    },
+    {
+      "id": "claude-todo-2026-12-10-1",
+      "t": "决定投不投莱顿阿曼博士岗：先查清自己硕士最早哪个月能毕业，能写进动机信再动手",
+      "due": "2026-12-15",
+      "why": "截止 12 月 17 日，材料要一页动机信、简历、写作样本和两位推荐人姓名",
+      "rel": "莱顿大学",
+      "key": "决定投不投莱顿阿曼博士岗：先查清自己硕士最早哪个月能毕业，能写进动机信再动手"
     }
   ],
   "adj": {},
-  "note": "今天只有 1 条，而且是边缘的。查了德国三维记录和摄影测量岗、博士岗、中国藏品来源研究、海湾博物馆教育、海上风电考古、联合国和资助，翻到的大多已经截止（Senckenberg 3D、Herder Opt3D、伯尔尼数字考古、阿姆斯特丹 VR 博士），要么要阿拉伯语或博士学位，要么原页打不开核实不了（不伦瑞克东亚策展、下萨克森来源研究）。"
+  "note": "今天 2 条。莱顿那个是带薪博士但方法是同位素，不是你的手艺，投不投取决于毕业时间。查过的大多已截止或要阿拉伯语、博士学位（赫尔辛基考古博士、VLIZ 海底古景观研究员、扎耶德国家博物馆教育岗），YPP 2027 只找到聚合站转述，没发。"
 }
