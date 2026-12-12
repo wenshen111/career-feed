@@ -1,6 +1,6 @@
 {
   "src": "claude",
-  "updated": "2026-12-11T07:53:02+01:00",
+  "updated": "2026-12-12T07:52:21+01:00",
   "items": [
     {
       "id": "claude-2026-11-27-visaguard-berlin-post-blaue-karte-gehalt",
@@ -154,6 +154,20 @@
       "link": "https://www.world-archaeology.com/news/cwa-photo-competition/",
       "found": "2026-12-10",
       "key": "world-archaeology.com/news/cwa-photo-competition"
+    },
+    {
+      "id": "claude-2026-12-12-uni-muenster-de-imperia-md-content-gesch",
+      "kind": "学校",
+      "title": "Wissenschaftliche/r Mitarbeiter/in（E13 TV-L，50%，带读博或教授资格）：史前与中世纪考古",
+      "org": "图宾根大学，史前与中世纪考古研究所（Prof. Martin Bartelheim）",
+      "loc": "德国图宾根",
+      "pay": "TV-L E13 的 50%，先签 3 年可续，最好 2027-04-01 入职",
+      "deadline": "2026-12-31",
+      "imp": 3,
+      "why": "德国境内拿工资读博的正式岗，GIS 和发掘经验写在加分项里；但硬门槛是史前考古学位、成绩优秀，偏好前罗马铁器时代或罗马帝国时期，和你的粟特方向不重合，每学期还要教 2 课时、做系里行政，图宾根本科课基本用德语上，招聘文没写语言要求不代表不需要。4 月入职前硕士拿不到学位就别投。",
+      "link": "https://www.uni-muenster.de/imperia/md/content/geschichte/ufg/schwarzesbrett/uni_tubingen_wissma_bis31.12.26.pdf",
+      "found": "2026-12-12",
+      "key": "uni-muenster.de/imperia/md/content/geschichte/ufg/schwarzesbrett/uni_tubingen_wissma_bis31.12.26.pdf"
     }
   ],
   "todos": [
@@ -180,8 +194,16 @@
       "why": "截止 12 月 17 日，材料要一页动机信、简历、写作样本和两位推荐人姓名",
       "rel": "莱顿大学",
       "key": "决定投不投莱顿阿曼博士岗：先查清自己硕士最早哪个月能毕业，能写进动机信再动手"
+    },
+    {
+      "id": "claude-todo-2026-12-12-1",
+      "t": "给 Bartelheim 发一封三句话的邮件，问清两件事：2027 年 4 月前硕士还没答辩能不能申请，2 课时教学能不能用英语",
+      "due": "2026-12-18",
+      "why": "图宾根这个岗 12 月 31 日截止，两个答案有一个是否定的就不用写两页博士设想",
+      "rel": "图宾根大学",
+      "key": "给 Bartelheim 发一封三句话的邮件，问清两件事：2027 年 4 月前硕士还没答辩能不能申请，2 课时教学能不能用英语"
     }
   ],
   "adj": {},
-  "note": "今天没有值得发的，0 条。查过的都不合格：南安普顿的历史船体三维变化检测博士（12 月 21 日截止）方向对口，但资助只给英国学费身份；扎耶德国家博物馆教育岗要阿拉伯语流利；Herder 研究所 Opt3D、Senckenberg 三维成像、Chronicle Heritage 沙特野外岗都已截止或关闭。莱顿阿曼博士 12 月 17 日截止，毕业时间那件事还没定的话，今天就该定。"
+  "note": "今天 1 条，图宾根史前考古的半职博士岗，对口程度一般，列出来是因为它在德国、带工资，不是因为合适。查过不合格的：Zayed 国家博物馆和 Al Shindagha 的教育岗要阿拉伯语；莱茵兰 LVR 波恩的助理岗要求在德国读硕士；Extent Heritage 澳洲海洋遗产顾问是中高级岗，没写签证和截止日；哥本哈根、奥胡斯、阿姆斯特丹、都柏林几个考古博士都已截止。莱顿 17 日截止，毕业时间定了没有。"
 }
